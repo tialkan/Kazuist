@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add README.md && git commit -m \"README: add kazuist.com redirect, remove Claude contributor\" && git push)",
+      "Bash(git checkout --orphan fresh && git add -A && git commit -m \"Kazuist — AI-Powered Turkish Law Education Ecosystem\" && git branch -D main && git branch -m main && git push --force origin main)",
+      "Bash(git checkout --orphan temp_clean && git add -A && git commit -m \"Kazuist — AI-Powered Turkish Law Education Ecosystem\" && git branch -D main && git branch -m main)",
+      "Bash(git log --oneline && git push origin main --force)"
+    ]
+  }
+}
